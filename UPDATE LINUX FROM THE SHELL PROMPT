@@ -3,3 +3,4 @@ sudo apt-get update
 sudo apt-get upgrade 
 sudo apt-get install update-manager-core 
 sudo do-release-upgrade
+(this is to recover file if removed from trash )Verify the file is now in the Trash folder at ~/.local/share/Trash.
