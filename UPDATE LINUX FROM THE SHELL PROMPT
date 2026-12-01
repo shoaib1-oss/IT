@@ -4,3 +4,10 @@ sudo apt-get upgrade
 sudo apt-get install update-manager-core 
 sudo do-release-upgrade
 (this is to recover file if removed from trash )Verify the file is now in the Trash folder at ~/.local/share/Trash.
+$ man 2 socket ($ man -a socket)($ man -k compress)($ man 3 printf)
+$ info ls ($ info cpio)
+Ubuntu/Debian: $ sudo apt install cpio
+CentOS/Fedora: $ sudo dnf install cpio
+openSUSE: $ sudo zypper install cpio
+Then run info cpio again.
+$ ls --help ($ help   # lists all the built-in commands )($ help cd   # shows usage for a specific built-in, e.g. cd)
