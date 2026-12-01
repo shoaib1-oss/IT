@@ -1,4 +1,4 @@
-About Windows - (winver)
+dAbout Windows - (winver)
 Administrative Tools - (control admintools)
 Calculator - (calc)
 Certificate Manager - (Certmgr.msc)
@@ -56,3 +56,9 @@ lusrmgr.msc
 powercfg.cpl
 powercfg.exe /hibernate on.
 sysdm.cpl
+dsa.msc (active directory users and computers)
+mstsc (remote desktop)
+control keymgr.dll (Credential Manager (saved passwords)
+outlook.exe /safe (outlook.exe /safe Outlook in Safe Mode (no add-ins)
+
+
