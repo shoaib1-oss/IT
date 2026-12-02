@@ -11,3 +11,34 @@ CentOS/Fedora: $ sudo dnf install cpio
 openSUSE: $ sudo zypper install cpio
 Then run info cpio again.
 $ ls --help ($ help   # lists all the built-in commands )($ help cd   # shows usage for a specific built-in, e.g. cd)
+$ sudo mount /dev/sda5 /home
+$ sudo umount /home
+$ df -Th
+$ cat /etc/fstab
+$ mount
+$ cat /proc/mounts
+$ rsync -av /home/student/project/ /backup/project/
+$ ls /bin /sbin
+/proc/cpuinfo  (/proc/meminfo)(/proc/version)(/proc/mounts)(/proc/<PID>)(cat /proc/version )
+$ diff file1 file2
+-u (Shows differences in unified format, the compact, widely used standard you'll see in modern tools and patches
+-c(Shows differences in the older context format, with several lines of surrounding context
+-r(Compares entire directories recursively, including all subdirectories
+-i(Ignores differences in uppercase vs. lowercase letters
+-w(Ignores differences in spaces and tabs (whitespace)
+-q(Reports only whether the files differ, without listing the differences
+(meld, vimdiff, and diffuse.)(cmp)
+$ diff3 MY-FILE COMMON-FILE YOUR-FILE
+$ file /bin/ls ($ file /etc/hostname)($ file report.txt)(
+$ rsync source destination
+$ rsync -avz --progress /home/student/project/ user@remote-server:/backup/project/
+$ rsync -av --delete /home/student/project/ /backup/project/
+$ rsync -av --delete --dry-run /home/student/project/ /backup/project/
+$ zip -r backup.zip mydir     # archives mydir into backup.zip
+$ unzip backup.zip            # extracts the contents
+tar xvf mydir.tar (Extract the contents of mydir.tar into the current directory
+tar zcvf mydir.tar.gz mydir (Create an archive of mydir and compress it with gzip
+tar jcvf mydir.tar.bz2 mydir (Create an archive of the mydir directory and compress it with bzip2, producing mydir.tar.bz2
+tar Jcvf mydir.tar.xz mydir (Create an archive of the mydir directory and compress it with xz, producing mydir.tar.xz
+tar xvf mydir.tar.gz (Extract the contents of the gzip-compressed archive mydir.tar.gz into the current directory. tar detects and handles the decompression automatically.
+dd if=/dev/sda of=sda.mbr bs=512 count=1
