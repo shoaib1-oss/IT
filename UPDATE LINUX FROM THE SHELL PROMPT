@@ -42,3 +42,54 @@ tar jcvf mydir.tar.bz2 mydir (Create an archive of the mydir directory and compr
 tar Jcvf mydir.tar.xz mydir (Create an archive of the mydir directory and compress it with xz, producing mydir.tar.xz
 tar xvf mydir.tar.gz (Extract the contents of the gzip-compressed archive mydir.tar.gz into the current directory. tar detects and handles the decompression automatically.
 dd if=/dev/sda of=sda.mbr bs=512 count=1
+$ ps -eo pid,ppid,stat,comm
+$ kill -9 <pid>
+$ kill -SIGKILL <pid>
+$ pgrep firefox
+$ kill -9 4820
+$ kill -SIGKILL 4820
+$ sudo nice -n -5 ./important-job
+$ updatedb &
+$ sleep 500 ($ bg %1)($ fg %1 
+$ jobs ($ jobs -l)
+ps -u <username>(ps -ef)(ps -eLf)($ ps aux)($ ps axo pid,ni,user,comm)($ pstree)
+PID (Process ID number
+User ID (The process's owner
+PR / NI (Priority and nice value
+VIRT / RES / SHR (Virtual, physical (resident), and shared memory
+S (Process state (e.g., R running, S sleeping, D uninterruptible sleep, Z zombie)
+%CPU / %MEM (Percentage of CPU and memory in use
+TIME+ (Total CPU time the process has used
+COMMAND (The command that started the process
+h or ? (Display the help screen listing the interactive keys
+P (Sort the process list by CPU usage (the default)
+M (Sort the process list by memory usage
+T (Sort the process list by cumulative CPU time
+t (Display or or hide the summary lines (tasks and CPU)
+m (Display or or hide the memory lines
+1 (Toggle between overall CPU stats and per-core stats
+d (Change the refresh interval
+r (Renice (change the priority of) a process
+k (Kill (send a signal to) a process
+q (Quit top and return to the prompt
+$ sudo apt install htop        # Ubuntu / Debian
+$ sudo dnf install htop        # Fedora / RHEL / CentOS Stream
+$ sudo zypper install htop     # openSUSE
+$ crontab -e
+30 08 10 06 * /home/sysadmin/full-backup
+$ sudo useradd bjmoose
+$ id
+$ sudo /usr/sbin/groupadd anewgroup
+$ sudo /usr/sbin/groupdel anewgroup
+$ groups rjsquirrel
+$ sudo /usr/sbin/usermod -a -G anewgroup rjsquirrel
+$ groups rjsquirrel
+$ sudo /usr/sbin/usermod -G rjsquirrel rjsquirrel
+$ cat <filename>
+$ echo string
+$ less somefile
+$ cat somefile | less
+$ head –n 5 /etc/default/grub
+$ tail -n 15 somefile.log
+$ tail -f somefile.log
+
